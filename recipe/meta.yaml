@@ -1,5 +1,5 @@
 {% set name = "base58" %}
-{% set version = "2.1.1" %}
+{% set version = "2.2.0" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/keis/base58/archive/v{{ version }}.tar.gz
-  sha256: 5df25ce3b3d2f7e9d5289b2c75ba9e5291b59b1c34f4f7c90df5ae5f87fe5fb9
+  sha256: d5b0864b77a2f049d9a523ccf48f8be0f3fbe6191f9d3f2433fcb881f3313dca
 
 build:
-  number: 1
+  number: 0
   noarch: python
   entry_points:
     - base58 = base58.__main__:main
